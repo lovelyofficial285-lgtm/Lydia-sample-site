@@ -1,4 +1,22 @@
-(function () {
+(function () { var btn = document.getElementById('menu-button');
+var nav = document.getElementById('mobile-nav');
+if (btn && nav) {
+  function setOpen(open) {
+    nav.hidden = !open;
+    btn.setAttribute('aria-expanded', String(open));
+  }
+  btn.addEventListener('click', function (e) {
+    e.stopImmediatePropagation();
+    setOpen(nav.hidden);
+  }, true);
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest('.mobile-dropdown-toggle')) return;
+    if (e.target.closest('a')) setOpen(false);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') setOpen(false);
+  });
+}
   /* ---------- Desktop dropdown ---------- */
   var dropdown = document.querySelector('.nav-dropdown');
   if (dropdown) {

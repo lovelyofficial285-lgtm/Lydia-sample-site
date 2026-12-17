@@ -706,4 +706,9 @@ footer{background-image:linear-gradient(rgba(25,43,33,.91),rgba(25,43,33,.91)),u
 /* ===== Why choose us + areas ===== */
 .why-areas{margin-top:56px;padding-top:40px;border-top:1px solid rgba(38,51,43,.18)}
 .why-areas h3{font-size:clamp(1.4rem,2.4vw,1.9rem);margin-bottom:8px}
-.why-areas p{margin-bottom:0}
+.why-areas p{margin-bottom:0} /* FAQ on location pages */
+.faq-section > h2{margin-bottom:34px}
+.detail-page .faq-section details p a:not(.button){color:#183b2d;font-weight:700}
+.detail-page .faq-section details p a:not(.button):hover{color:#8a6817} .faq-section > h2{margin-bottom:34px}
+.detail-page .faq-section details p a:not(.button){color:#183b2d;font-weight:700}
+.detail-page .faq-section details p a:not(.button):hover{color:#8a6817}
